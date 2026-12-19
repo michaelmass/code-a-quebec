@@ -33,6 +33,7 @@ import albertLockettProfile from "@/images/profiles/albert-lockett.jpeg";
 import alexandreAubutProfile from "@/images/profiles/alexandre-aubut.jpeg";
 import mathieuFaucherProfile from "@/images/profiles/mathieu-faucher.jpeg";
 import clementAbergelProfile from "@/images/profiles/clement-abergel.jpeg";
+import denisRousselProfile from "@/images/profiles/denis-roussel.jpeg";
 
 export type Profile = {
   profile: StaticImageData;
@@ -225,8 +226,10 @@ export const profiles = {
   },
   sherifBenha: {
     name: "Sherif Benha",
-    position: "Developer",
+    position: "Data Architecture Advisor",
     profile: sherifBenhaProfile,
+    company: "Hikari Data",
+    profileLinkedIn: "https://www.linkedin.com/in/behnasherif/",
   },
   aliAmineGhazali: {
     name: "Ali Amine Ghazali",
@@ -299,7 +302,15 @@ export const profiles = {
     company: "Bell",
     profileLinkedIn: "https://www.linkedin.com/in/cl%C3%A9ment-abergel-300913202/",
     companyLinkedIn: "https://www.linkedin.com/company/bell-media-/home/"
-  }
+  },
+  denisRoussel: {
+    name: "Denis Roussel",
+    position: "Data Scientist",
+    profile: denisRousselProfile,
+    company: "Centreon",
+    profileLinkedIn: "https://www.linkedin.com/in/denis-r-505a87b9/",
+    companyLinkedIn: "https://www.linkedin.com/company/centreonsoftware/home/"
+  },
 } satisfies Record<string, Profile>;
 
 
@@ -322,6 +333,30 @@ export type Event = {
 };
 
 export const events: Event[] = [
+  {
+    number: "23",
+    date: "2026-11-26",
+    talks: [
+      {
+        profiles: profiles.denisRoussel,
+        title: "Forecasting without training: time-series foundation models",
+        links: [],
+        summary: "Denis présente les modèles fondamentaux de séries temporelles, préentraînés sur des milliards de points et capables de produire des prévisions sans entraînement sur des données inédites. Il explique comment fonctionne la prévision zero-shot, dans quels cas elle surpasse les modèles entraînés sur ses propres données et quels compromis elle implique.",
+      },
+      {
+        profiles: profiles.sherifBenha,
+        title: "Should you write your own Data Engineering Framework?",
+        links: [],
+        summary: "Sherif explore les patrons récurrents de l'ingénierie des données et les raisons qui poussent certaines équipes à créer leur propre framework, avec des résultats mitigés. À l'ère des assistants de programmation IA, il explique comment concevoir des frameworks plus robustes et agiles plutôt que de simplement générer des ETL en quelques minutes.",
+      },
+      {
+        profiles: profiles.alexisFortinCote,
+        title: "Beyond the Prompt: Building an LLM Harness",
+        links: [],
+        summary: "Alexis retrace l'évolution des LLM, des boîtes de dialogue de ChatGPT aux travailleurs numériques actifs comme Claude Code et Codex. Il construit en direct un harness complet en Python, montrant comment il relie la prédiction du prochain token à la gestion d'état, l'exécution d'actions et la gestion d'erreurs, tout en générant des données d'entraînement pour les futurs modèles.",
+      }
+    ]
+  },
   {
     number: "22",
     date: "2026-10-29",
