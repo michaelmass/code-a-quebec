@@ -342,18 +342,21 @@ export const events: Event[] = [
         title: "Forecasting without training: time-series foundation models",
         links: [],
         summary: "Denis présente les modèles fondamentaux de séries temporelles, préentraînés sur des milliards de points et capables de produire des prévisions sans entraînement sur des données inédites. Il explique comment fonctionne la prévision zero-shot, dans quels cas elle surpasse les modèles entraînés sur ses propres données et quels compromis elle implique.",
+        youtubeUrl: "https://youtube.com/watch?v=AD4Qz5fyHVo"
       },
       {
         profiles: profiles.sherifBenha,
         title: "Should you write your own Data Engineering Framework?",
         links: [],
         summary: "Sherif explore les patrons récurrents de l'ingénierie des données et les raisons qui poussent certaines équipes à créer leur propre framework, avec des résultats mitigés. À l'ère des assistants de programmation IA, il explique comment concevoir des frameworks plus robustes et agiles plutôt que de simplement générer des ETL en quelques minutes.",
+        youtubeUrl: "https://www.youtube.com/watch?v=5H4iftg11So"
       },
       {
         profiles: profiles.alexisFortinCote,
         title: "Beyond the Prompt: Building an LLM Harness",
         links: [],
         summary: "Alexis retrace l'évolution des LLM, des boîtes de dialogue de ChatGPT aux travailleurs numériques actifs comme Claude Code et Codex. Il construit en direct un harness complet en Python, montrant comment il relie la prédiction du prochain token à la gestion d'état, l'exécution d'actions et la gestion d'erreurs, tout en générant des données d'entraînement pour les futurs modèles.",
+        youtubeUrl: "https://www.youtube.com/watch?v=SFDXwfI6BbM"
       }
     ]
   },
@@ -366,7 +369,7 @@ export const events: Event[] = [
         title: "Clickhouse crash course",
         links: [],
         summary: "Nathaniel donne un bel aperçu de ClickHouse, de ses principales fonctionnalités et des contextes où il constitue un bon choix. Il couvre notamment des concepts comme le moteur de table MergeTree, l'ingestion des données et les vues matérialisées.",
-        youtubeUrl: "https://youtube.com/watch?v=cPUzT4uBFdY&feature=youtu.be"
+        youtubeUrl: "https://youtube.com/watch?v=cPUzT4uBFdY"
       },
       {
         profiles: profiles.clementAbergel,
